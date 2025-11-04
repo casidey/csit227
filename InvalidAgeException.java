@@ -1,4 +1,4 @@
-package erorr_handling;
+package csit227;
 
 public class InvalidAgeException extends Exception{
     public InvalidAgeException(String message){

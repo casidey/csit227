@@ -1,4 +1,4 @@
-package erorr_handling;
+package csit227;
 
 public class Developer extends Employee{
     private Manager projectManager;
@@ -10,12 +10,19 @@ public class Developer extends Employee{
 
     public Manager getManager(){
         return projectManager;
-
     }
 
+    public void assignPM(Manager manager){
+        if(projectManager == null){
+            projectManager = manager;
+        }
+        else{
+            System.out.println("Already has Manager!!!");
+        }
+    }
 
-    public void setManager(Manager projectManager){
-        this.projectManager = projectManager;
+    public void removePM(){
+        projectManager = null;
     }
 
     @Override

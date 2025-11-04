@@ -1,4 +1,4 @@
-package erorr_handling;
+package csit227;
 
 import java.util.List;
 import java.util.Scanner;
@@ -89,7 +89,38 @@ public class Main {
                     }
 
                     break;
+                case "add m":
+                    System.out.print("Enter name: ");
+                    name = sc.nextLine();
+                    System.out.print("Enter age: ");
+                    age = sc.nextInt();
+                    sc.nextLine();
+                    System.out.print("Enter salary: ");
+                    salary = sc.nextDouble();
+                    sc.nextLine();
 
+                    try{
+                        if(name == null || name.trim().isEmpty()){
+                            throw new InvalidNameException("Name cannot be empty");
+                        }
+                        if(age < 0){
+                            throw new InvalidAgeException("Age cannot be negative : " + age);
+                        }
+                        if(salary < 450){
+                            salary = 450;
+                            throw new InvalidSalaryException("Salary cannot be below the minimum: " + salary);
+                        }
+                        persons.add(new Manager(name, age, salary));
+                    }catch(InvalidAgeException | InvalidNameException | InvalidSalaryException a){
+                        System.out.println(a.getMessage());
+                    }
+                    break;
+
+                case "assign pm":
+                    System.out.println("Enter developer name: ");
+                    String dev = sc.nextLine();
+                    System.out.println("Enter Manager name: ");
+                    String man = sc.nextLine();
 
 
                 case "print":

@@ -1,4 +1,4 @@
-package erorr_handling;
+package csit227;
 
 public class Manager extends Employee{
 
@@ -14,5 +14,13 @@ public class Manager extends Employee{
         System.out.println("I am managing.");
     }
 
-    public void raise()
+    public void raise(Employee e, double salary){
+        if(e == this){
+            setSalary(getSalary() + salary);
+        }
+        else{
+            e.setSalary(getSalary() + salary);
+            this.setSalary(getSalary() + salary / 2);
+        }
+    }
 }

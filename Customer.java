@@ -1,4 +1,4 @@
-package erorr_handling;
+package csit227;
 
 public class Customer extends Person{
     public Customer(String name, int age){

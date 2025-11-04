@@ -1,4 +1,4 @@
-package erorr_handling;
+package csit227;
 
 public class Employee extends Person{
     private double salary;
@@ -6,6 +6,14 @@ public class Employee extends Person{
     public Employee(String name, int age, double salary){
         super(name, age);
         this.salary = salary;
+    }
+
+    public void setSalary(double salary) {
+        this.salary = salary;
+    }
+
+    public double getSalary(){
+        return salary;
     }
 
     @Override

@@ -1,7 +1,7 @@
-package erorr_handling;
+package csit227;
 
 public abstract class Person {
-    private String name;
+    private final String name;
     private int age;
 
     public Person(String name, int age){
